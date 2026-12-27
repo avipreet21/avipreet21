@@ -36,26 +36,6 @@ I enjoy solving challenging problems through software development, data analytic
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
 
-## Featured Projects
-
-### [Co-op Career AI Assistant](https://github.com/avipreet21/coop-career-ai-assistant)
-
-An AI-powered application that uses semantic search and retrieval-augmented generation (RAG) to extract relevant insights from over 140 SFU co-op reports.
-
-**Technologies:** Python, Sentence Transformers, FAISS, NLP
-
-### [Predictive Maintenance Analytics](https://github.com/avipreet21/predictive-maintenance-analytics)
-
-A machine learning project focused on predicting equipment failures through data analysis, classification, and model evaluation.
-
-**Technologies:** Python, Pandas, NumPy, Scikit-learn
-
-### AI Activist
-
-A privacy-themed 2D Java game featuring intelligent enemy movement, breadth-first search pathfinding, object-oriented design, and automated software testing.
-
-**Technologies:** Java, BFS, Maven, JUnit, JaCoCo
-
 ## Certifications
 
 - CompTIA A+
